@@ -1,102 +1,92 @@
-# Nike-Vs-Adidas-Shoe-Classification
-A Deep Learning-based image classification project that identifies whether a shoe belongs to the Nike or Adidas brand using a Convolutional Neural Network (CNN).
+🚀 **Project Spotlight: Nike vs Adidas Shoe Classification using Deep Learning**
 
-📌 Project Overview
+I'm excited to share my **Nike vs Adidas Shoe Classification** project, a Deep Learning-based image classification system developed to identify whether a shoe image belongs to **Nike or Adidas**.
 
-This project uses Deep Learning and Computer Vision techniques to classify shoe images into two categories:
+🧠 **Project Overview**
 
-Nike
-Adidas
+The project uses a **Convolutional Neural Network (CNN)** to learn visual patterns such as shape, design, and appearance from shoe images and classify them into two categories:
 
-The model learns visual patterns such as shape, design, logo, and other image features from the training dataset and predicts the brand of a new shoe image.
+👟 Nike
+👟 Adidas
 
-🛠️ Technologies Used
-Python
-TensorFlow
-Keras
-NumPy
-Matplotlib
-OpenCV
-Jupyter Notebook
+🔄 **Machine Learning Workflow**
 
-🧠 Model
+📌 Dataset Collection
+📌 Image Preprocessing
+📌 Image Resizing & Normalization
+📌 Data Augmentation
+📌 Train-Test Split
+📌 CNN Model Development
+📌 Model Training
+📌 Model Evaluation
+📌 Shoe Brand Prediction
 
-Model: Convolutional Neural Network (CNN)
+🛠️ **Technologies Used**
 
-The workflow includes:
+• Python
+• TensorFlow / Keras
+• NumPy
+• Pandas
+• Matplotlib
+• Seaborn
+• OpenCV
+• Jupyter Notebook
 
-Collecting and organizing Nike and Adidas shoe images
-Image preprocessing and resizing
-Data augmentation
-Splitting data into training and validation sets
-Building the CNN model
-Training the model
-Evaluating model performance
-Predicting the brand of new shoe images
+🖼️ **Image Preprocessing**
 
-📂 Project Structure
-Nike-Adidas-Shoe-Classification/
-│
-├── dataset/
-│   ├── Nike/
-│   └── Adidas/
-│
-├── notebooks/
-│   └── Nike_Adidas_Classification.ipynb
-│
-├── model/
-│   └── shoe_classifier.h5
-│
-├── test_images/
-│
-├── requirements.txt
-├── README.md
-└── .gitignore
+To prepare the images for training, I worked with:
 
-🔄 Project Workflow
-Shoe Images
-     ↓
-Image Preprocessing
-     ↓
-Image Resizing
-     ↓
-Data Augmentation
-     ↓
-Train / Validation Split
-     ↓
-CNN Model
-     ↓
-Model Training
-     ↓
-Model Evaluation
-     ↓
-Nike / Adidas Prediction
+✔ Image resizing
+✔ Pixel normalization
+✔ Label encoding
+✔ Data augmentation
+✔ Handling invalid images
+✔ Train-test splitting
 
-📊 Classification
-The model performs binary image classification:
-| Input             | Output |
-| ----------------- | ------ |
-| Nike Shoe Image   | Nike   |
-| Adidas Shoe Image | Adidas |
+🏗️ **CNN Architecture**
 
-🔮 Future Enhancements
-Add more shoe brands such as Puma, Reebok, and Converse
-Improve model accuracy using transfer learning
-Deploy the model as a Flask web application
-Add real-time image prediction
-Create a responsive user interface
-Deploy the application on a cloud platform
+The model includes:
 
-🎯 Learning Outcomes
-Through this project, I gained practical experience in:
+• Convolutional layers for feature extraction
+• ReLU activation
+• Max Pooling layers
+• Flatten layer
+• Dense layers
+• Output layer for binary classification
 
-Convolutional Neural Networks (CNN)
-Image preprocessing
-Data augmentation
-Deep Learning model development
-Image classification
-TensorFlow/Keras
-Model evaluation
+📊 **Model Evaluation**
 
-👩‍💻 Author
-Lahari Grandhi
+The model performance can be evaluated using:
+
+✅ Accuracy
+✅ Loss
+✅ Confusion Matrix
+✅ Classification Report
+✅ Training & Validation Accuracy/Loss visualization
+
+💡 **Key Learning Outcomes**
+
+This project helped me gain practical experience in:
+
+• Deep Learning and CNNs
+• Image Classification
+• Computer Vision
+• TensorFlow/Keras
+• Image Preprocessing
+• Data Augmentation
+• Model Training & Evaluation
+
+🔮 **Future Enhancements**
+
+I plan to enhance the project by:
+
+➡️ Adding more brands such as Puma, Reebok, and New Balance
+➡️ Implementing Transfer Learning with ResNet, MobileNet, or EfficientNet
+➡️ Building a Flask/Django web application
+➡️ Adding real-time image prediction
+➡️ Deploying the model to the cloud
+➡️ Exploring mobile application integration
+
+This project was a great opportunity to strengthen my practical knowledge of **Deep Learning, Computer Vision, and AI**, while working on a real-world image classification problem.
+
+#DeepLearning #ComputerVision #Python #TensorFlow #Keras #CNN #MachineLearning #ArtificialIntelligence #ImageClassification #DataScience #AIProjects #DeepLearningProjects #GitHub #Portfolio #Learning #PythonDeveloper
